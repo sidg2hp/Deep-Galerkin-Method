@@ -85,3 +85,15 @@ Desktop.ini
 # Logs
 logs/
 *.log
+# Python virtual environments
+dgm_env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
